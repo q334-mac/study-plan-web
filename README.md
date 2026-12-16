@@ -2,6 +2,11 @@
 
 学习计划 + 自习打卡：记任务、专注计时、按天/按周/按科目统计，并给出智能建议。纯前端单页应用，数据保存在本机浏览器（localStorage），不需要服务器与注册。
 
+## 在线访问（已部署）
+
+- GitHub Pages：https://q334-mac.github.io/study-plan-web/
+- 源码仓库：https://github.com/q334-mac/study-plan-web
+
 ## 怎么跑
 
 - 方式一：双击 `index.html`，用 Edge / Chrome / Safari 打开。
